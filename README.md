@@ -1,6 +1,6 @@
 # BMI Calculator (Assembly Language)
 
-The **BMI Calculator** is a program developed in **x86 Assembly language** that calculates the Body Mass Index (BMI) from user-provided height and weight. After calculation, it displays the corresponding health category:
+The **BMI Calculator** is a program developed in **x86 Assembly language** that calculates the Body Mass Index(BMI) from user-provided height and weight. After calculation, it displays the corresponding health category:
 
 - Underweight  
 - Perfect  
